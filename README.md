@@ -12,8 +12,11 @@ All apps here are :
 
 | Logo                                                       | Name                                                     | Description                                  |
 | :--------------------------------------------------------: | -------------------------------------------------------- | -------------------------------------------- |
-| <img src="apps/upsnap/metadata/logo.jpg" width="64">       | [UpSnap](https://github.com/seriousm4x/UpSnap)           | Simple Wake-on-LAN      |
-
+| <img src="apps/docker-socket-proxy/metadata/logo.jpg" width="64"> | [Docker Socket Proxy](https://github.com/Tecnativa/docker-socket-proxy) | Secure Docker socket access |
+| <img src="apps/freshrss/metadata/logo.jpg" width="64"> | [FreshRSS](https://github.com/FreshRSS/FreshRSS) | RSS feed aggregator |
+| <img src="apps/leantime/metadata/logo.jpg" width="64"> | [Leantime](https://github.com/Leantime/leantime) | Project and task management |
+| <img src="apps/lldap/metadata/logo.jpg" width="64"> | [LLDAP](https://github.com/lldap/lldap) | Lightweight LDAP server |
+| <img src="apps/upsnap/metadata/logo.jpg" width="64"> | [UpSnap](https://github.com/seriousm4x/UpSnap) | Simple Wake-on-LAN |
 
 
 ### 👨‍💻 How to use ?
