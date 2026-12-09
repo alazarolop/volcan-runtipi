@@ -1,6 +1,6 @@
 services:
   leantime:
-    image: leantime/leantime:3.10.4
+    image: leantime/leantime:3.17.0
     volumes:
       - ${APP_DATA_DIR}/data/userfiles:/var/www/html/userfiles
       - ${APP_DATA_DIR}/data/public_userfiles:/var/www/html/public/userfiles
