@@ -6,7 +6,7 @@
   "exposable": true,
   "port": 8090,
   "tipi_version": 3,
-  "version": "v5.7.1",
+  "version": "v5.7.5",
   "author": "seriousm4x",
   "categories": [
     "network",
@@ -20,7 +20,7 @@
     "amd64"
   ],
   "created_at": 1786917600000,
-  "updated_at": 1790073000000,
+  "updated_at": 1796815800000,
   "dynamic_config": true,
   "form_fields": [],
   "min_tipi_version": "4.5.0"
