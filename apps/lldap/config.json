@@ -6,7 +6,7 @@
   "exposable": true,
   "port": 17170,
   "tipi_version": 2,
-  "version": "v0.6.3",
+  "version": "v0.6.4",
   "author": "lldap",
   "categories": [
     "network",
@@ -19,8 +19,8 @@
     "arm64",
     "amd64"
   ],
-  "created_at": 1789747200,
-  "updated_at": 1790101800,
+  "created_at": 1789747200000,
+  "updated_at": 1796815800000,
   "dynamic_config": true,
   "form_fields": [
     {
