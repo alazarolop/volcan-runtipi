@@ -6,7 +6,7 @@
   "exposable": true,
   "port": 8089,
   "dynamic_config": true,
-  "tipi_version": 12,
+  "tipi_version": 13,
   "version": "3.17.0",
   "categories": ["utilities"],
   "description": "Leantime is an open source project management system for non-project managers.",
