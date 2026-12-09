@@ -6,7 +6,7 @@
   "exposable": false,
   "port": 2375,
   "tipi_version": 1,
-  "version": "v0.5.0",
+  "version": "lts",
   "author": "dockerproxy",
   "categories": [
     "network",
@@ -19,8 +19,9 @@
     "arm64",
     "amd64"
   ],
-  "created_at": 1790073000,
-  "updated_at": 1790073000,
+  "created_at": 1790073000000,
+  "updated_at": 1796815800000,
+  "force_pull": true,
   "dynamic_config": true,
   "form_fields": [],
   "min_tipi_version": "4.5.0"
